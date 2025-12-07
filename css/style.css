@@ -3,6 +3,7 @@
   border-radius: 50%;
   padding: 8px;
   transition: transform 0.3s;
+  cursor: pointer;
 }
 .btn-selected {
   transform: scale(1) !important;
@@ -16,4 +17,8 @@
 }
 .hidden-bar {
   transform: translateY(-100%);
+}
+
+button{
+  cursor: pointer;
 }

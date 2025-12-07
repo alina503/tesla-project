@@ -57,7 +57,7 @@
         </div>
       </section>
       <!--sidebar -->
-      <aside class="w-full md:w-1/3 pl-0 md: pl-8 mt-6 md:mt-0 z-2">
+      <aside class="w-full lg:w-[400px] pl-0 md: pl-8 mt-6 md:mt-0 z-2">
         <h1 class="text-5xl text-center font-bold mb-5">Model Y</h1>
         <h2 class="text-xl text-center font-light">Customize Your Car</h2>
         <!-- exterior buttons -->
@@ -65,7 +65,7 @@
           <h3 class="font-semibold mb-2">Exterior Color</h3>
           <div class="flex space-x-4" id="exterior-buttons">
             <button
-              class="btn-selected trasition-transform duration-300 hover:scale-110"
+              class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110"
             >
               <img
                 src="./images/button-stealth-grey.avif"
@@ -74,7 +74,7 @@
                 data-color="stealthGrey"
               />
             </button>
-            <button class="trasition-transform duration-300 hover:scale-110">
+            <button class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110">
               <img
                 src="./images/button-pearl-white.avif"
                 alt="Pearl White"
@@ -82,15 +82,15 @@
                 data-color="pearlWhite"
               />
             </button>
-            <button class="trasition-transform duration-300 hover:scale-110">
+            <button class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110">
               <img
                 src="./images/button-deep-blue-metallic.avif"
                 alt="Deep Blue"
                 class="w-12"
-                data-color="deepBlue"
+                data-color="blueMetallic"
               />
             </button>
-            <button class="trasition-transform duration-300 hover:scale-110">
+            <button class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110">
               <img
                 src="./images/button-solid-black.avif"
                 alt="Solid Black"
@@ -98,7 +98,7 @@
                 data-color="solidBlack"
               />
             </button>
-            <button class="trasition-transform duration-300 hover:scale-110">
+            <button class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110">
               <img
                 src="./images/button-ultra-red.avif"
                 alt="Ultra Red"
@@ -106,22 +106,22 @@
                 data-color="ultraRed"
               />
             </button>
-            <button class="trasition-transform duration-300 hover:scale-110">
+            <button class="min-w-[50px] min-h-[50px] trasition-transform duration-100 hover:scale-110">
               <img
                 src="./images/button-quicksilver.avif"
                 alt="Quicksilver"
                 class="w-12"
-                data-color="quickSilver"
+                data-color="quicksilver"
               />
             </button>
           </div>
         </div>
         <!-- interior buttons -->
-        <div class="my-8" id="interior-buttons">
+        <div class="my-8">
           <h3 class="font-semibold mb-2">Interior Color</h3>
-          <div class="flex space-x-4">
+          <div class="flex space-x-4 " id="interior-buttons">
             <button
-              class="btn-selected trasition-transform duration-300 hover:scale-110"
+              class=" trasition-transform duration-300 hover:scale-110"
             >
               <img
                 src="./images/button-dark.avif"
@@ -140,8 +140,8 @@
             </button>
           </div>
         </div>
-        <!-- whell buttons -->
-        <div class="mb-8" id="whell-buttons">
+        <!-- wheel buttons -->
+        <div class="mb-8" id="wheel-buttons">
           <h3 class="font-semibold mb-2">Wheels</h3>
           <button
             class="w-full py-4 mb-2 bg-gray-700 hover:bg-gray-600 hover:text-white text-white rounded-lg transition-colors duration-300"
@@ -150,6 +150,7 @@
           </button>
           <button
             class="w-full py-4 mb-2 bg-gray-200 hover:bg-gray-600 hover:text-white rounded-lg transition-colors duration-300"
+            
           >
             Performance Wheels (+$2,500)
           </button>
@@ -169,7 +170,8 @@
         <!-- performance upgrade -->
         <div class="mb-8">
           <h3 class="font-semibold mb-2">Performance Package</h3>
-          <button class="w-full py-4 bg-gray-200 hover:bg-gray-400 rounded-lg">
+          <button  id="performance-btn"
+           class=  "w-full py-4 bg-gray-200 hover:bg-gray-400 rounded-lg">
             Performance Upgrade (+$5,000)
           </button>
         </div>
